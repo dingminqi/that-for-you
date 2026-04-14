@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>予你</title>
+        <style>
+            body{background-color: rgb(159, 194, 232);font-family: 'Times New Roman', Times, serif;text-align: center;padding-top: 50px;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+            button{padding: 10px 20px;font-size: 16px;cursor: pointer;}
+            h1{
+                text-align: center;
+                color: #666;
+            }
+            .author{
+                text-align: center;
+                color: #87b2ed;
+                border-bottom: 1px solid#ddd;
+                padding-bottom: 10px;
+                margin-bottom: 30px;
+            }
+            p{
+                text-indent: 2em;
+                line-height: 1.8;
+                margin-bottom: 16px;
+                font-size: 16px;
+                color: #333;
+            }
+            .quote{
+                text-indent: 0;
+                font-style: italic;
+                color: #666;
+                border-left: 4px solid#2c3e50;
+                padding-left: 20px;
+                margin: 20px 0;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>“面上云淡风轻，心底早已山鸣谷应”</h1>
+        <audio id="bgMusic" src="music.mp3"loop></audio>
+        <button id="playBtn" style="padding: 8px 16px;font-size: 16px;cursor: pointer;margin: 20px 0;background-color: #2c3e50;color: white;border: none;border-radius: 20px;">
+            🎵 播放音乐
+        </button>
+        <script>
+            const audio = document.getElementById('bgMusic');
+            const btn = document.getElementById('playBtn');
+            let isPlaying = false;
+
+            btn.addEventListener('click',function(){
+                if(isPlaying){
+                    audio.pause();
+                    btn.innerHTML = '🎵 播放音乐';
+                    isPlaying = false;
+                }else{
+                    audio.play();
+                    btn.innerHTML = '⏸️ 暂停';
+                    isPlaying = true;
+                }
+            });
+        </script>
+        <img src="youyi.jpg" alt="缘分让我们相遇" width="500" height="400">
+        <p>你总说敏感的人需要一颗强大的心脏。</p>
+        <p>那次，暑假，认识了一个女孩，是我从来没有在社交平台上加微信以来，第一次加一个人微信，不知道是什么吸引力，鬼使神差的加上的。和她相处很融洽，她也很亲和，三观正，真诚，善良。随着聊天深入，我也渐渐了解她的生活，还有她的过往（也许只是冰山一角）。直至有一天，她跟我说，她最近很不好，而且持续很久了，总是心慌、耳鸣、失眠.......</p>
+        <p>我当时听到她倾诉这些，首先是心疼，我不敢去想象她经历了什么，以至于变成这样。也一直知道她总是受委屈了不愿意找人倾诉，总是将情绪藏在心底，也许是她不想说、怕说出来被他人认为是自己敏感，或者无处说、不知道如何开口说。所以她总是表现得云淡风轻，把情绪留在夜里，思索起来，这些委屈又全化作成了泪水。她总是这样“云淡风轻”，而那些未被消化的情绪却化作成千上万根针，一根一根扎入心里，也许过去了几天，不痛了，但伤害也造成了。她还是默默承受着痛苦，也在给自己洗脑“是自己太敏感、想多了”，可即便是这样，她还是会忍不住去想。我不知道怎么才能让她敞开心扉，所以一遍又一遍地告诉她，委屈可以说，可以跟我说，我会一直在。但她总是认为自己太消极了，太负能量了，害怕自己影响我。我只想跟她说，听她诉说虽然会有感触，这是人的本能，一个非冷血的人都会有感触，于我而言，这些算不上影响，只是倾听了一个伤心的小女孩倾诉了委屈，这也是我唯一能为她做的事情，谈何影响。对于这个小女孩而言，把委屈说出来了，也算是倾泻了一些心里的负荷......</p>
+        <p>如果用一种花形容她，那便是山茶花。敢爱敢恨，如山茶花一般————绽放时开得热烈，凋落时，整朵殒落，有不甘但决绝。她学会了放弃一段不合适的感情，可以不舍，但不妥协。</p>
+        <p>她也曾问过我多次，为什么对她好，相识不久，为什么要这样。</p>
+        <p>在此，我还是再一次表示我的理由。</p>
+        <p>她是一个真诚、善良，总是会考虑他人的小女孩，她要强，也无法卸下所有伪装。也许我想，我可以看到她“强大”外表下的柔软，每声“没事”后面的“说不出口”，我似乎可以读懂她的隐喻。她是一个拧巴的人，拧巴到话到了嘴边，却依旧开不了口。都说“拧巴的人，需要一个引导型恋人”，我不知道自己是不是引导型人格，更不知道能成为谁的恋人，唯独能做的就是告诉你：受委屈是可以不用强撑着的，可以苦，可以说，我不想看到你在藏匿委屈。我们真心交友，所以，我认为我应该与你的真心对等。你总是把自己说得不好，以后，不允许你这样说自己！月亮都有阴晴圆缺，更何况是一个活生生的人。和你一样，我也不喜欢虚情假意，在这个真真假假的互联网时代，真诚很珍贵，也很难得。很高兴，你信任我，我也坚定自己绝对是一个信得过的人。也许你有想过自己值得我这样吗，“值得”而且是“十分值得”这是我的答案。</p>
+        <div class="quote">
+            “高敏感是一种天赋”。
+        </div>
+        <p>你说自己很容易感受到一些事情。这并不是一件坏事，这意味着你能感受到身边的恶意（哪怕很微小），然后自己慢慢抽离，及时止损。有时候不能责怪自己太敏感，既然感受到了，就意味着恶意不一定不存在。这是你的心脏在提醒你，过后要多考察这个人，从而来判断这个人是否有必要留在身边。不用害怕身边陪伴的人不多，“你心芬芳，蝴蝶自来”，虽然这句话像鸡汤，却也是事实。要知道，我虽然不在你身边，只要你回头、你需要，我就在你身后。其实，也许在你身边，我可能只是一个网友，很缥缈，于你而言，我不敢奢望自己的重要性，我只想做自己应该做的，倾尽真心，落子无悔。所谓“君子修其身，正其心”，不辜负任何一个人的真心，便是修身正心......</p>
+        <p>最后，不要受困于一段不合适的感情，我知道在你的人际交往中，你总是受到禁锢，嘴上说不在意，实则心里还是会有些放不下。挂念其实难免，但是伤心了，不要压抑情绪，可以发泄。一切情绪，存在即合理。如果化解不了，可以找我倾诉。</p>
+        <div class="quote">“纵使有千万条好路，我都想与你同行”</div>
+        <p>只要你回头，我就站在你身后......</p>
+        <p style="text-align: right;margin-top: 40px;">
+            2026年4月10日<br>
+            凌晨
+        </p>
+    </body>
+</html>
